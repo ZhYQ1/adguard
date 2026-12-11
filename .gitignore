@@ -1,0 +1,70 @@
+# ---- secrets / local config ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Go ----
+services/gateway-go/bin/
+services/gateway-go/vendor/
+*.exe
+*.test
+*.out
+
+# ---- Java / Maven ----
+services/control-plane-java/target/
+services/control-plane-java/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+!**/wrapper/*.jar
+
+# ---- Python ----
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# ---- data / models / artifacts ----
+/data/
+/models/
+/artifacts/
+*.db
+*.db-shm
+*.db-wal
+.pull-*.log
+*.log
+.tmp/
+
+# ---- IDE / OS ----
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# python build/temp dirs created by pip editable installs (never commit)
+pip-build-env-*/
+pip-modern-metadata-*/
+pip-ephem-wheel-cache-*/
+pip-install-*/
+pip-unpack-*/
+pip-metadata-*/
+
+# M4 training artifacts (adapters/checkpoints stay in WSL; metrics/configs are committed)
+services/model-training/reports/experiments/*/artifacts/
+services/model-training/runs/
+services/pipeline-py/pytest-of-*/
+services/model-training/pytest-of-*/
+/pytest-of-*/
+# build/packaging outputs
+/dist/
+
+# ---- personal / not for public repo ----
+简历-全栈.md
+面试弹药库.md
